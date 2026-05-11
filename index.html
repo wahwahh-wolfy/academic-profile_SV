@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light" />
+  <title>Steven Vose, PhD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,400&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+```
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+body {
+  font-family: 'EB Garamond', Georgia, serif;
+  background-color: #f4efe3 !important;
+  color: #111111 !important;
+  font-size: 19px;
+  line-height: 1.75;
+}
+
+/* Force light background everywhere dark mode tries to creep in */
+main, section, main * {
+  background-color: transparent;
+  color: #111111;
+}
+
+main {
+  background-color: #f4efe3 !important;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+section {
+  background-color: #f4efe3 !important;
+  padding: 64px 0 40px;
+  border-bottom: 1px solid #c8bfa8;
+}
+
+/* NAV */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #2b2318;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  font-family: 'Lato', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #f0e8d6;
+  text-decoration: none;
+  padding: 14px 22px;
+  transition: background-color 0.2s;
+}
+
+nav a:hover {
+  background-color: #4a3a28;
+  color: #ffffff;
+}
+
+/* HEADER */
+header {
+  background-color: #ede6d4;
+  border-bottom: 2px solid #b5a88a;
+  padding: 72px 40px 60px;
+  text-align: center;
+}
+
+header .label {
+  font-family: 'Lato', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #6b4c28;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: clamp(2.2rem, 6vw, 3.8rem);
+  color: #111111;
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+header .subtitle {
+  font-family: 'EB Garamond', serif;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: #333333;
+  max-width: 500px;
+  margin: 0 auto 32px;
+}
+
+header .cv-link {
+  display: inline-block;
+  font-family: 'Lato', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #6b4c28;
+  text-decoration: none;
+  border: 2px solid #6b4c28;
+  padding: 10px 24px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+header .cv-link:hover {
+  background-color: #6b4c28;
+  color: #f4efe3;
+}
+
+section:last-child {
+  border-bottom: none;
+}
+
+section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: 2rem;
+  color: #111111;
+  margin-bottom: 8px;
+}
+
+.rule-line {
+  width: 48px;
+  height: 2px;
+  background-color: #8b6030;
+  margin: 0 0 28px;
+}
+
+section p {
+  color: #111111;
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+}
+
+/* PUBLICATIONS */
+#publications ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#publications li {
+  color: #111111;
+  font-size: 1.05rem;
+  padding: 14px 0 14px 20px;
+  border-bottom: 1px solid #d5cbb5;
+  position: relative;
+}
+
+#publications li:last-child {
+  border-bottom: none;
+}
+
+#publications li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 25px;
+  width: 10px;
+  height: 2px;
+  background-color: #8b6030;
+}
+
+/* CONTACT */
+#contact .contact-box {
+  background-color: #ede6d4;
+  border: 1px solid #b5a88a;
+  padding: 32px 36px;
+}
+
+#contact .contact-box p {
+  color: #111111;
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+#contact .contact-box a {
+  color: #5a1e00;
+  text-decoration: underline;
+}
+
+#contact .contact-box a:hover {
+  color: #111111;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px 24px;
+  font-family: 'Lato', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: #444444;
+  border-top: 1px solid #c8bfa8;
+  margin-top: 60px;
+  background-color: #ede6d4;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  header { padding: 48px 20px 40px; }
+  main { padding: 0 20px; }
+  nav a { padding: 12px 14px; font-size: 10px; }
+  section { padding: 48px 0 28px; }
+  #contact .contact-box { padding: 24px 20px; }
+}
+```
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#resources">Resources</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <p class="label">Academic Profile</p>
+    <h1>Steven Vose, PhD</h1>
+    <p class="subtitle">Scholar of Jainism, South Asian Religions, Ethics, and Religious History</p>
+    <a class="cv-link" href="/cv.pdf" download>Download CV</a>
+  </header>
+
+  <main>
+
+```
+<section id="research">
+  <h2>Research</h2>
+  <div class="rule-line"></div>
+  <p>
+    My research focuses on Jain intellectual traditions, monastic communities,
+    religious ethics, and the historical development of South Asian religious thought.
+  </p>
+  <p>
+    I am particularly interested in how Jain thinkers have engaged with questions
+    of ethics, knowledge, and community across centuries of textual and material culture.
+  </p>
+</section>
+
+<section id="publications">
+  <h2>Selected Publications</h2>
+  <div class="rule-line"></div>
+  <ul>
+    <li>Book Title, Publisher, Year.</li>
+    <li>Article Title, <em>Journal Name</em>, Year.</li>
+    <li>Chapter Title, Edited Volume, Year.</li>
+  </ul>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <div class="rule-line"></div>
+  <p>
+    Courses in Jainism, South Asian religions, ethics, ritual, and religious history.
+  </p>
+</section>
+
+<section id="resources">
+  <h2>Learning Resources</h2>
+  <div class="rule-line"></div>
+  <p>
+    Accessible introductions to Jain concepts, reading guides, and course materials
+    for students and the general public.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="rule-line"></div>
+  <div class="contact-box">
+    <p>For inquiries about research, speaking, or teaching:</p>
+    <p><a href="mailto:email@university.edu">email@university.edu</a></p>
+    <p>Department of Religion &nbsp;·&nbsp; [University Name]</p>
+  </div>
+</section>
+```
+
+  </main>
+
+  <footer>
+    &copy; 2026 Steven Vose, PhD &nbsp;·&nbsp; All rights reserved
+  </footer>
+
+</body>
+</html>
